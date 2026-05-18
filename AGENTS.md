@@ -5,7 +5,7 @@ This file helps AI coding agents understand how to build Endstone plugins in C++
 Endstone is a plugin framework for Minecraft Bedrock Dedicated Server (BDS). C++ plugins
 are compiled to shared libraries (.dll on Windows, .so on Linux) placed in the server's
 `plugins/` folder.
-
+ 
 Docs: https://endstone.dev/latest/
 Example plugin: see `include/` and `src/` in this repo.
 
