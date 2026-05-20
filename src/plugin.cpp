@@ -8,7 +8,7 @@ ENDSTONE_PLUGIN(/*name=*/"cpp_example", /*version=*/CPP_EXAMPLE_VERSION, /*main_
 {
     prefix = "ExamplePlugin";
     description = "C++ example plugin for Endstone servers";
-    website = "https://github.com/EndstoneMC/cpp-exam
+    website = "https://github.com/EndstoneMC/cpp-example-plugin";
     authors = {"Endstone Developers <hello@endstone.dev>"};
 
     // Commands are declared with a fluent builder API.
